@@ -399,6 +399,8 @@
         <button id="roast-generator-button" onclick="roastGenerator()">Press me to cry</button>
         <h2>TruthyOrFalsy</h2>
         <textarea id="truthyorfalsyinput" onkeydown="handleKeyPress6(event)" placeholder="type text or a number to see if it is truthy or falsy!"></textarea>
+        <h2>Day of the week greeter!</h2>
+        <textarea id="daygreeterinput" onkeydown="handleKeyPress7(event)" placeholder="type a day of the week to see a greeting!"></textarea>
     </section>
 
     <script>
@@ -457,6 +459,12 @@
             }
         }
 
+        function handleKeyPress7(event) {
+            if (event.key === "Shift") {
+                dayOfWeekGreeter();
+            }
+        }
+
         let score = 0;
         
         function addScore(event) {
@@ -474,6 +482,7 @@
     <script src="scripts/random-audio-player.js"></script>
     <script src="scripts/temp-converter.js"></script>
     <script src="scripts/roast-generator.js"></script>
-    <script src ="scripts/truthyorfalsy.js"></script>
+    <script src="scripts/truthyorfalsy.js"></script>
+    <script src="scripts/dayofweekgreeter.js"></script>
 </body>
 </html>
